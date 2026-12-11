@@ -2,7 +2,7 @@
 
 ## Building software for the AI era
 
-We are a French company building software products with AI at their heart: in what they do for people, and in the way
+We build software products with AI at their heart: in what they do for people, and in the way
 we make them.
 
 ### What we believe
